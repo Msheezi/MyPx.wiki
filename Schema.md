@@ -18,6 +18,7 @@ Index on email, unique: true
 Index on session_token, unique: true
 
 Posts (photos)
+
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
@@ -43,6 +44,7 @@ author_id (commenter id)
 commenter_id
 
 Comments
+
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
@@ -62,6 +64,7 @@ photo_id
 author_id (photo's author_id)
 
 Galleries
+
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
@@ -75,6 +78,7 @@ categories
 title
 
 Categories
+
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
@@ -87,6 +91,7 @@ photo_id
 user_id
 
 Taggings
+
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
@@ -98,6 +103,7 @@ tags
 name
 
 Tags
+
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
