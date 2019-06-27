@@ -13,9 +13,9 @@ Users
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
 
-Index on username, unique: true
-Index on email, unique: true
-Index on session_token, unique: true
+Index on: username, unique: true
+Index on: email, unique: true
+Index on: session_token, unique: true
 
 Posts (photos)
 
@@ -34,14 +34,10 @@ Posts (photos)
 | updated_at     | datetime     | not null                       |
 | created_at     | datetime     | not null                       |
 
-Indexes: category_id refereces categories.id, author_id references users table
+Indexes: 
+category_id: references  categories.id
+author_id:   references  users table
 
-
-
-comments
-photo_id
-author_id (commenter id)
-commenter_id
 
 Comments
 
@@ -54,14 +50,10 @@ Comments
 | updated_at     | datetime     | not null                       |
 | created_at     | datetime     | not null                       |
 
-Indexes: photo_id references photos.id , author_id references users 
+Indexes: 
+photo_id:  references photos.id 
+author_id: references users 
 
-galleries
-title
-description
-owner_id (who created the gallery)
-photo_id 
-author_id (photo's author_id)
 
 Galleries
 
@@ -74,8 +66,9 @@ Galleries
 | photo_id       | integer      | not null, indexed, foreign key |
 | created_at     | datetime     | not null                       |
 
-categories
-title
+Indexes:
+creator_id: references users
+photo_id: references photos.id
 
 Categories
 
@@ -85,22 +78,19 @@ Categories
 | title          | string       | not null                       |
 
 
-taggings(join table)
-tag_id
-photo_id
-user_id
-
 Taggings
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
-| tag_id         | integer      | not null                       |
-| photo_id       | integer      | not null                       |
+| tag_id         | integer      | not null, indexed, foreign key |                    
+| photo_id       | integer      | not null, indexed, foreign key |                    
 | user_id        | integer      | not null, indexed, foreign key |
 
-tags
-name
+Indexes: 
+tag_id references tags.id
+photo_id references photos.id
+user_id references users.id
 
 Tags
 
