@@ -1,7 +1,7 @@
-Schema
+## Schema
 
 
-Users
+### Users
 
 | column name     | data type |           details             |
 |-----------------|-----------|-------------------------------|
@@ -13,11 +13,11 @@ Users
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
 
-Index on: username, unique: true
-Index on: email, unique: true
-Index on: session_token, unique: true
+* Index on: username, unique: true
+* Index on: email, unique: true
+* Index on: session_token, unique: true
 
-Posts (photos)
+###Posts (photos)
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -35,11 +35,11 @@ Posts (photos)
 | created_at     | datetime     | not null                       |
 
 Indexes: 
-category_id: references  categories.id
-author_id:   references  users table
+* category_id: references  categories.id
+* author_id:   references  users table
 
 
-Comments
+###Comments
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -51,11 +51,11 @@ Comments
 | created_at     | datetime     | not null                       |
 
 Indexes: 
-photo_id:  references photos.id 
-author_id: references users 
+* photo_id:  references photos.id 
+* author_id: references users 
 
 
-Galleries
+###Galleries
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -67,10 +67,10 @@ Galleries
 | created_at     | datetime     | not null                       |
 
 Indexes:
-creator_id: references users
-photo_id: references photos.id
+* creator_id: references users
+* photo_id: references photos.id
 
-Categories
+###Categories
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -78,7 +78,7 @@ Categories
 | title          | string       | not null                       |
 
 
-Taggings
+###Taggings
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -88,11 +88,11 @@ Taggings
 | user_id        | integer      | not null, indexed, foreign key |
 
 Indexes: 
-tag_id references tags.id
-photo_id references photos.id
-user_id references users.id
+* tag_id references tags.id
+* photo_id references photos.id
+* user_id references users.id
 
-Tags
+###Tags
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
