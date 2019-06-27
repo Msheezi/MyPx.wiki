@@ -17,7 +17,7 @@
 * Index on: email, unique: true
 * Index on: session_token, unique: true
 
-###Posts (photos)
+### Posts (photos)
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -39,7 +39,7 @@ Indexes:
 * author_id:   references  users table
 
 
-###Comments
+### Comments
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -55,7 +55,7 @@ Indexes:
 * author_id: references users 
 
 
-###Galleries
+### Galleries
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -70,7 +70,7 @@ Indexes:
 * creator_id: references users
 * photo_id: references photos.id
 
-###Categories
+### Categories
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -78,7 +78,7 @@ Indexes:
 | title          | string       | not null                       |
 
 
-###Taggings
+### Taggings
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -92,7 +92,7 @@ Indexes:
 * photo_id references photos.id
 * user_id references users.id
 
-###Tags
+### Tags
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
