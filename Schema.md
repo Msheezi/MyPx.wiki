@@ -23,7 +23,7 @@
 |----------------|--------------|--------------------------------|
 | id             | integer      | not null, primary key          |
 | title          | string       | not null, indexed, foreign key |
-| body(image)    | ???          | not null                       |
+| image_url      | string       | not null                       |
 | category_id    | integer      | not null, indexed, foreign key |                 
 | author_id      | integer      | not null, indexed, foreign key |                  
 | camera_name    | text         | not null                       |
