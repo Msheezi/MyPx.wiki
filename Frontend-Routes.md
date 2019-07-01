@@ -1,1 +1,7 @@
-This will hold frontend routing to be accomplished within the app
+frontend routes 
+* home “/“
+* profile page “/user/:username”
+* signin “/signin”
+* signup “/signup”
+* post picture
+    * postpictures “/post/new
