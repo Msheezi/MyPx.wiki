@@ -1,6 +1,7 @@
 ``` 
 
- { entities: {
+ { 
+   entities: {
                 posts: {
                         {id: 1,
                         title: "The Stars at Night",
