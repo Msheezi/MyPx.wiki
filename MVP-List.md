@@ -1,6 +1,9 @@
-mvp list
-*Hosting on Heroku (W8D2)
-*User Auth (W8D5)
+
+* Hosting on Heroku (W8D2)
+     * The site will be hosted on Heroku and the wiki homepage will be updated with the final link
+
+* User Auth (W8D5)
+     * A user will be able to login/logout of the webpage
 
 * post pictures
     * Users can login and upload their pictures
