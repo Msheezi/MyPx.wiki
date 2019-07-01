@@ -9,8 +9,7 @@
                         imageUrl: ,
                         authorName: Jimmy Johnson,
                         cameraName: ,
-                        lensType:  }
-                     },
+                        lensType:  }},
                 users: { 
                         {
                         id: 1,
