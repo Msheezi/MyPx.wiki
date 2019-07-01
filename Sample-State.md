@@ -17,7 +17,7 @@
             firstName: Jimmy,
             lastName: Johnson
             },
-             {
+        {
             id: 2,
             username: "daywalker",
             firstName: "Blade",
@@ -38,7 +38,7 @@
         body: "Nice photo but the stars in Lateveria are 10 times brigher!"
         }
     },
-    tags
+    tags: {},
               
 },
      ui: {},
