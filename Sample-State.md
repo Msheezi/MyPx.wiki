@@ -3,7 +3,7 @@
  { 
    entities: {
                 posts: {
-                        1: {id: 1,
+                     1: {id: 1,
                         title: "The Stars at Night",
                         category: "Landscapes",
                         imageUrl: ,
