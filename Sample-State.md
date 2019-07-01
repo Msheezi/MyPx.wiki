@@ -3,7 +3,7 @@
  { 
    entities: {
                 posts: {
-                        {id: 1,
+                        1: {id: 1,
                         title: "The Stars at Night",
                         category: "Landscapes",
                         imageUrl: ,
@@ -11,13 +11,13 @@
                         cameraName: ,
                         lensType:  }},
                 users: { 
-                        {
+                     1: {
                         id: 1,
                         username: "nightcrawler",
                         firstName: Jimmy,
                         lastName: Johnson
                         },
-                        {
+                     2: {
                         id: 2,
                         username: "daywalker",
                         firstName: "Blade",
@@ -27,13 +27,13 @@
                         },
 
                 comments: {
-                        {
+                     1: {
                         id: 1
                         author: Johnny Jenkins, 
                         title: "I Love Starry Nights",
                         body: "I love this picture so much!! Thanks for sharing!!"
                         },
-                        {
+                     2: {
                         id: 2
                         author: Dr. Doom, 
                         title: "Latveria is better",
