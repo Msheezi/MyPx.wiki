@@ -1,6 +1,6 @@
 mvp list
-Hosting on Heroku (W8D2)
-User Auth (W8D5)
+*Hosting on Heroku (W8D2)
+*User Auth (W8D5)
 
 * post pictures
     * Users can login and upload their pictures
