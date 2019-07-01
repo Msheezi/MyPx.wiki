@@ -1,1 +1,5 @@
-```javascript...```
+```{ entities: {},
+     ui: {},
+     sessions: {}
+}
+```
