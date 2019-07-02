@@ -1,5 +1,7 @@
-//Edit <Username> and <Project Name> to reflect your situation
-1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
+[MyPxHome](https://github.com/Msheezi/fullstack/wiki)
++ [MVP List](https://github.com/Msheezi/fullstack/wiki/MVP-List)
++ [Schema](https://github.com/Msheezi/fullstack/wiki/Schema)
++ [Sample State](https://github.com/Msheezi/fullstack/wiki/Sample-State)
++ [Backend Routes](https://github.com/Msheezi/fullstack/wiki/Backend-Routes)
++ [Frontend Routes](https://github.com/Msheezi/fullstack/wiki/Frontend-Routes)
++ [Sample State](https://github.com/Msheezi/fullstack/wiki/Sample-State)
