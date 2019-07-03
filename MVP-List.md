@@ -1,5 +1,5 @@
 
-* Hosting on Heroku (W8D2)
+1. * Hosting on Heroku (W8D2)
      * The site will be hosted on Heroku and the wiki homepage will be updated with the final link
 
 * User Auth (W8D5)
