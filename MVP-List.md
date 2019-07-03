@@ -2,9 +2,11 @@
 MyPx (500px Clone) is an application photographers of all skill can use to share and showcase works.  Users have the ability to categorize their own works and the ability subscribe and collaborate with other users.  
 
 1. Hosting on Heroku (7/3/2019, 1 day)
-2. User Auth 
-     * Account Creation
-* Login, Logout, Demo Login (7/5/2019 2 days)
+2. User Auth(7/5/2019 2 days)
+* User can create an account 
+* User can Login using new account
+* User can Logout of their account
+* Website users will be able to login using a Demo Login 
 3. Posts (7/7/2019 2 days)
 4. Home Feed (7/9/2019 2 days)
 5. Follows (7/10/2019 1 day)
