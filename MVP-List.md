@@ -15,6 +15,8 @@ MyPx (500px Clone) is an application photographers of all skill can use to share
 * A Logged in user can delete (remove a post) that they created
 * A Logged in user can update the `Title` and `Category` of an existing Post
 ## 4. Home Feed (7/9/2019 2 days)
+* A logged in user will see photos from users they have followed
+
 ## 5. Follows (7/10/2019 1 day)
 ## 6. Profile Page (7/11/2019 1 day)
 ## 7. Production ReadMe (7/12/2019 1 day)
