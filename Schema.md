@@ -21,7 +21,7 @@
 
 ### posts
 
-| column name    | data type    |   details                      |
+| COLUMN    | DATA TYPE |           DETAILS           |
 |----------------|--------------|--------------------------------|
 | `id`             | integer      | not null, primary key          |
 | `title`          | string       | not null, indexed, foreign key |
@@ -43,7 +43,7 @@ Indexes:
 
 ### comments
 
-| column name    | data type    |   details                      |
+| COLUMN    | DATA TYPE |           DETAILS           |
 |----------------|--------------|--------------------------------|
 | `id`             | integer      | not null, primary key          |
 | `photo_id`       | string       | not null, indexed, foreign key |
@@ -59,7 +59,7 @@ Indexes:
 
 ### galleries
 
-| column name    | data type    |   details                      |
+| COLUMN    | DATA TYPE |           DETAILS           |
 |----------------|--------------|--------------------------------|
 | `id`             | integer      | not null, primary key          |
 | `title`          | string       | not null                       |
@@ -74,7 +74,7 @@ Indexes:
 
 ### categories
 
-| column name    | data type    |   details                      |
+| COLUMN    | DATA TYPE |           DETAILS           |
 |----------------|--------------|--------------------------------|
 | `id`             | integer      | not null, primary key          |
 | `title`          | string       | not null                       |
@@ -82,7 +82,7 @@ Indexes:
 
 ### taggings
 
-| column name    | data type    |   details                      |
+| COLUMN    | DATA TYPE |           DETAILS           |
 |----------------|--------------|--------------------------------|
 | `id`             | integer      | not null, primary key          |
 | `tag_id`         | integer      | not null, indexed, foreign key |                    
@@ -96,7 +96,7 @@ Indexes:
 
 ### tags
 
-| column name    | data type    |   details                      |
+| COLUMN    | DATA TYPE |           DETAILS           |
 |----------------|--------------|--------------------------------|
 | `id`             | integer      | not null, primary key          |
 | `name`           | string       | not null                       |
