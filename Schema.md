@@ -1,19 +1,19 @@
 ## Schema
 
 
-### users
+### `users`
 
 | column name     | data type |           details             |
 |-----------------|-----------|-------------------------------|
-| id              | integer   | not null, primary key         |
-| username        | string    | not null, indexed foreign key |
-| email           | string    | not null indexed              |
-| first_name      | string    | not null                      |
-| last_name       | string    | not null                      |     
-| password_digest | string    | not null                      |
-| session_token   | string    | not null                      |
-| created_at      | datetime  | not null                      |
-| updated_at      | datetime  | not null                      |
+| `id`              | integer   | not null, primary key         |
+| `username`        | string    | not null, indexed foreign key |
+| `email`           | string    | not null indexed              |
+| `first_name`      | string    | not null                      |
+| `last_name`       | string    | not null                      |     
+| `password_digest` | string    | not null                      |
+| `session_token`   | string    | not null                      |
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
 
 * Index on: `username`, unique: true
 * Index on: `email`, unique: true
@@ -23,18 +23,18 @@
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
-| id             | integer      | not null, primary key          |
-| title          | string       | not null, indexed, foreign key |
-| image_url      | string       | not null                       |
-| category_id    | integer      | not null, indexed, foreign key |                 
-| author_id      | integer      | not null, indexed, foreign key |                  
-| camera_name    | text         |                                |
-| lens           | text         |                                |
-| f_stop         | text         |                                |
-| shutter_speed  | text         |                                |
-| ISO            | integer      |                                |
-| updated_at     | datetime     | not null                       |
-| created_at     | datetime     | not null                       |
+| `id`             | integer      | not null, primary key          |
+| `title`          | string       | not null, indexed, foreign key |
+| `image_url`      | string       | not null                       |
+| `category_id`    | integer      | not null, indexed, foreign key |                 
+| `author_id`      | integer      | not null, indexed, foreign key |                  
+| `camera_name`    | text         |                                |
+| `lens`           | text         |                                |
+| `f_stop`         | text         |                                |
+| `shutter_speed`  | text         |                                |
+| `ISO`            | integer      |                                |
+| `updated_at`     | datetime     | not null                       |
+| `created_at`     | datetime     | not null                       |
 
 Indexes: 
 * `category_id`: references  categories.id
@@ -45,12 +45,12 @@ Indexes:
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
-| id             | integer      | not null, primary key          |
-| photo_id       | string       | not null, indexed, foreign key |
-| author_id      | integer      | not null, indexed, foreign key |
-| body           | textarea     | not null                       |
-| updated_at     | datetime     | not null                       |
-| created_at     | datetime     | not null                       |
+| `id`             | integer      | not null, primary key          |
+| `photo_id`       | string       | not null, indexed, foreign key |
+| `author_id`      | integer      | not null, indexed, foreign key |
+| `body`           | textarea     | not null                       |
+| `updated_at`     | datetime     | not null                       |
+| `created_at`     | datetime     | not null                       |
 
 Indexes: 
 * `photo_id`:  references `photos.id` 
@@ -61,12 +61,12 @@ Indexes:
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
-| id             | integer      | not null, primary key          |
-| title          | string       | not null                       |
-| description    | textarea     | not null                       |
-| creator_id     | integer      | not null, indexed, foreign key |
-| photo_id       | integer      | not null, indexed, foreign key |
-| created_at     | datetime     | not null                       |
+| `id`             | integer      | not null, primary key          |
+| `title`          | string       | not null                       |
+| `description`    | textarea     | not null                       |
+| `creator_id`     | integer      | not null, indexed, foreign key |
+| `photo_id`       | integer      | not null, indexed, foreign key |
+| `created_at`     | datetime     | not null                       |
 
 Indexes:
 * `creator_id`: references `users`
@@ -76,18 +76,18 @@ Indexes:
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
-| id             | integer      | not null, primary key          |
-| title          | string       | not null                       |
+| `id`             | integer      | not null, primary key          |
+| `title`          | string       | not null                       |
 
 
 ### taggings
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
-| id             | integer      | not null, primary key          |
-| tag_id         | integer      | not null, indexed, foreign key |                    
-| photo_id       | integer      | not null, indexed, foreign key |                    
-| user_id        | integer      | not null, indexed, foreign key |
+| `id`             | integer      | not null, primary key          |
+| `tag_id`         | integer      | not null, indexed, foreign key |                    
+| `photo_id`       | integer      | not null, indexed, foreign key |                    
+| `user_id`        | integer      | not null, indexed, foreign key |
 
 Indexes: 
 * `tag_id` references `tags.id`
@@ -98,8 +98,8 @@ Indexes:
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
-| id             | integer      | not null, primary key          |
-| name           | string       | not null                       |
+| `id`             | integer      | not null, primary key          |
+| `name`           | string       | not null                       |
 
 
 
