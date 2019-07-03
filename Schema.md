@@ -1,7 +1,7 @@
 ## Schema
 
 
-### Users
+### users
 
 | column name     | data type |           details             |
 |-----------------|-----------|-------------------------------|
@@ -15,11 +15,11 @@
 | created_at      | datetime  | not null                      |
 | updated_at      | datetime  | not null                      |
 
-* Index on: username, unique: true
-* Index on: email, unique: true
-* Index on: session_token, unique: true
+* Index on: `username`, unique: true
+* Index on: `email`, unique: true
+* Index on: `session_token`, unique: true
 
-### Posts (photos)
+### posts
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -28,20 +28,20 @@
 | image_url      | string       | not null                       |
 | category_id    | integer      | not null, indexed, foreign key |                 
 | author_id      | integer      | not null, indexed, foreign key |                  
-| camera_name    | text         | not null                       |
-| lens           | text         | not null                       |
-| f_stop         | text         | not null                       |
-| shutter_speed  | text(float?) | not null                       |
-| ISO            | integer      | not null                       |
+| camera_name    | text         |                                |
+| lens           | text         |                                |
+| f_stop         | text         |                                |
+| shutter_speed  | text         |                                |
+| ISO            | integer      |                                |
 | updated_at     | datetime     | not null                       |
 | created_at     | datetime     | not null                       |
 
 Indexes: 
-* category_id: references  categories.id
-* author_id:   references  users table
+* `category_id`: references  categories.id
+* `author_id`:   references  users table
 
 
-### Comments
+### comments
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -53,11 +53,11 @@ Indexes:
 | created_at     | datetime     | not null                       |
 
 Indexes: 
-* photo_id:  references photos.id 
-* author_id: references users 
+* `photo_id`:  references `photos.id` 
+* `author_id`: references users 
 
 
-### Galleries
+### galleries
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -69,10 +69,10 @@ Indexes:
 | created_at     | datetime     | not null                       |
 
 Indexes:
-* creator_id: references users
-* photo_id: references photos.id
+* `creator_id`: references `users`
+* `photo_id`: references `photos.id`
 
-### Categories
+### categories
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -80,7 +80,7 @@ Indexes:
 | title          | string       | not null                       |
 
 
-### Taggings
+### taggings
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
@@ -90,11 +90,11 @@ Indexes:
 | user_id        | integer      | not null, indexed, foreign key |
 
 Indexes: 
-* tag_id references tags.id
-* photo_id references photos.id
-* user_id references users.id
+* `tag_id` references `tags.id`
+* `photo_id` references `photos.id`
+* `user_id` references `users.id`
 
-### Tags
+### tags
 
 | column name    | data type    |   details                      |
 |----------------|--------------|--------------------------------|
