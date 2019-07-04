@@ -8,4 +8,4 @@ MyPx is a clone of the 500px website.  500px is a site where photographers of al
 * [Sample State](https://github.com/Msheezi/fullstack/wiki/Sample-State)
 * [Backend Routes](https://github.com/Msheezi/fullstack/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/Msheezi/fullstack/wiki/Frontend-Routes)
-* [Sample State](https://github.com/Msheezi/fullstack/wiki/Sample-State)
+
