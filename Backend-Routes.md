@@ -1,2 +1,4 @@
 HTML
 
+
+* `GET /` `RootController#root` 
